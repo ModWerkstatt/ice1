@@ -569,7 +569,7 @@ return {
 				engineTransportModes = { },
 				filterTags = { },
 				loadSpeed = 2,
-				comfortFactor = 0.9,
+				comfortFactor = 0.8,
 				reversible = true,
 				transportModes = { "TRAIN", "ELECTRIC_TRAIN", },
 			},
