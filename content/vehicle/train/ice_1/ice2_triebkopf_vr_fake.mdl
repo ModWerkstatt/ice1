@@ -357,6 +357,7 @@ return {
 		},
 		metadata = { 
 			availability = { 
+				notifyWhenAvailable = false,
 				yearFrom = 2026,
 				yearTo = 0,
 			},

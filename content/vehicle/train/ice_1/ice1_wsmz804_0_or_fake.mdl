@@ -231,6 +231,7 @@ return {
 		},
 		metadata = { 
 			availability = { 
+				notifyWhenAvailable = false,
 				yearFrom = 1991,
 				yearTo = 1994,
 			},

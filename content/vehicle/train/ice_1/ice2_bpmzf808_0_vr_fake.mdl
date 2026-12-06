@@ -615,6 +615,7 @@ return {
 		},
 		metadata = { 
 			availability = { 
+				notifyWhenAvailable = false,
 				yearFrom = 2020,
 				yearTo = 2026,
 			},
